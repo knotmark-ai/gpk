@@ -1,0 +1,6 @@
+interface:
+  display_name: "GPK Plan"
+  short_description: "Clarify core goals and plan Areas, Projects and action paths"
+  default_prompt: "Use $gpk-plan to clarify my underlying goal, anchor its Area, and design a focused Project path with initial Tasks."
+policy:
+  allow_implicit_invocation: true
