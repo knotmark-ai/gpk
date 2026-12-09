@@ -1,0 +1,6 @@
+interface:
+  display_name: "GPK Ingest"
+  short_description: "Plan, research and retain external material into GPK"
+  default_prompt: "Use $gpk-ingest to read or investigate this material, propose a list-based Ingest Plan showing how it maps to my Sources, Wikis, Goals and Areas, and persist it once confirmed."
+policy:
+  allow_implicit_invocation: true
